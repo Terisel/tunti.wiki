@@ -6,10 +6,6 @@ Tervetuloa Tunti-sovelluksen wikiin! Tämä dokumentaatio tarjoaa kattavan yleis
 
 1. [Projektin yleiskatsaus](#projekti)
 2. [Teknologiset valinnat](#teknologiat)
-3. [Roadmap](#roadmap)
-4. [Suunnittelu ja käyttöliittymä](#suunnittelu)
-5. [Hyvät käytännöt](#hyvat-kaytannot)
-6. [Loppusanat](#loppusanat)
 
 ---
 
